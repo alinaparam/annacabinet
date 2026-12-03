@@ -265,7 +265,7 @@
       <!-- SUBSCRIPTION -->
       <div class="sub-card">
         <div class="sub-card-head">🎟 Абонемент</div>
-        <div class="sub-row">Оплаченных уроков: <span>4</span></div>
+        <div class="sub-row">Оплаченных уроков: <span>3</span></div>
       </div>
 
       <!-- SCHEDULE -->
@@ -295,9 +295,63 @@
       <div class="card">
         <div class="card-head">📖 Уроки и материалы</div>
         <div class="lesson-tabs">
-          <div class="lesson-tab active" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab active" onclick="switchLessons('december', this)">Декабрь</div>
         </div>
-        <div class="lesson-month active" id="lessons-november">
+                <div class="lesson-month active" id="lessons-december">
+          <div class="lesson-item">
+            <div class="lesson-item-head" onclick="toggleLesson(this)">
+              <div class="lesson-title">Party rules: must, have to, mustn’t, don’t have to, had to</div>
+              <div class="lesson-date-badge">1 декабря</div>
+              <div class="chevron">&#9660;</div>
+            </div>
+            <div class="lesson-body">
+              <div class="lesson-section">
+                <div class="lesson-section-label">Что делали на уроке</div>
+                <ul class="topic-list">
+                  <li>Warm-up: настроение, работа, планы на праздники</li>
+                  <li>Повторили слова в текстах «Lily’s crazy December» и «Zoe’s last week in the lab»</li>
+                  <li>Правило: must, have to, mustn’t, don’t have to и прошедшее время had to</li>
+                  <li>Аудирования: правила вечеринки Зои, звонок Лили, отель на горнолыжном курорте</li>
+                  <li>Shadowing и разговор про корпоративы, Тайного Санту и Новый год</li>
+                  <li>Новые слова: binge-watch, overwhelmed, wide-eyed, open-hearted, pottery, make a toast, a corporate party…</li>
+                </ul>
+              </div>
+              <div class="hw-block">
+                <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Тренажёр «Party season»: слова, история, времена, must / have to / had to, аудирование</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/anyahmw/party-season.html" target="_blank">&#128214; Открыть задания</a>
+                  </div>
+                </div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Shadowing: фразы с урока — слушай и повторяй</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/anyahmw/Shadowing%20-%20Party%20season.mp4" target="_blank">&#127908; Открыть видео</a>
+                  </div>
+                </div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Прочитать статью «Penicillin: the messy lab» и ответить на вопросы голосом</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/anyahmw/penicillin.html" target="_blank">&#128300; Открыть статью</a>
+                  </div>
+                </div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Повторить слова: там 10 новых</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/words/anya/" target="_blank">&#128218; Открыть мои слова</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+<div class="lesson-month" id="lessons-november">
           <div class="lesson-item">
             <div class="lesson-item-head" onclick="toggleLesson(this)">
               <div class="lesson-title">Пробный урок: знакомство</div>
@@ -360,21 +414,21 @@
               <div class="hw-block">
                 <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать интерактивные задания</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/" target="_blank">&#128214; Открыть задания</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать задание на доске</div>
                     <a class="hw-link" href="https://app.holst.so/share/b/f6a5d8c5-addc-400b-a785-8e51ade76d2d" target="_blank">&#128203; Открыть доску</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Выучить новые слова</div>
                     <a class="hw-link" href="https://termin.world/share/a144e3ea" target="_blank">&#128218; Открыть карточки</a>
@@ -410,21 +464,21 @@
               <div class="hw-block">
                 <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать интерактивные задания</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/star-week.html" target="_blank">&#128214; Открыть задания</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать задание на доске</div>
                     <a class="hw-link" href="https://app.holst.so/share/b/f6a5d8c5-addc-400b-a785-8e51ade76d2d" target="_blank">&#128203; Открыть доску</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Повторить слова</div>
                     <a class="hw-link" href="https://alinaparam.github.io/words/anya/" target="_blank">&#128218; Открыть мои слова</a>
@@ -460,21 +514,21 @@
               <div class="hw-block">
                 <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать интерактивные задания</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/my-week.html" target="_blank">&#128214; Открыть задания</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Прочитать статью и ответить на вопросы голосовыми</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/hela.html" target="_blank">&#128300; Открыть статью</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Повторить слова</div>
                     <a class="hw-link" href="https://alinaparam.github.io/words/anya/" target="_blank">&#128218; Открыть мои слова</a>
@@ -502,21 +556,21 @@
               <div class="hw-block">
                 <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Тренажёр: правила в лаборатории</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/rules-in-the-lab.html" target="_blank">&#128214; Открыть задания</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Прочитать статью «Rules written in blood»</div>
                     <a class="hw-link" href="https://alinaparam.github.io/anyahmw/rules-written-in-blood.html" target="_blank">&#128300; Открыть статью</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Повторить слова: там 6 новых</div>
                     <a class="hw-link" href="https://alinaparam.github.io/words/anya/" target="_blank">&#128218; Открыть мои слова</a>
@@ -548,12 +602,19 @@
       <div class="card">
         <div class="card-head">📊 Прогресс</div>
         <div class="month-tabs">
-          <div class="month-tab active" onclick="switchMonth('november', this)">Ноябрь</div>
+          <div class="month-tab" onclick="switchMonth('november', this)">Ноябрь</div>
+          <div class="month-tab active" onclick="switchMonth('december', this)">Декабрь</div>
         </div>
-        <div class="month-stats active" id="stats-november">
+        <div class="month-stats" id="stats-november">
           <div class="stat-row">
             <div class="stat-box"><div class="sv">5</div><div class="sl">Уроков</div></div>
-            <div class="stat-box"><div class="sv">4/5</div><div class="sl">Домашек</div></div>
+            <div class="stat-box"><div class="sv">5/5</div><div class="sl">Домашек</div></div>
+          </div>
+        </div>
+        <div class="month-stats active" id="stats-december">
+          <div class="stat-row">
+            <div class="stat-box"><div class="sv">1</div><div class="sl">Уроков</div></div>
+            <div class="stat-box"><div class="sv">0/1</div><div class="sl">Домашек</div></div>
           </div>
         </div>
       </div>
